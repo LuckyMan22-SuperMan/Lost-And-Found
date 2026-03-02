@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+app/chatbot/
+*.log
+nlu.json
+*.rasa
+app/se_proj/
+app/__MACOSX/
+app/rasa_env/
+.env
+.env.local
+.env.*.local
+
